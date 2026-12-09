@@ -1,0 +1,387 @@
+[
+  {
+    "id": "989190",
+    "title": "Veste Blanc Cassé Texturée Effet Frangé",
+    "price": 650,
+    "currency": "MAD",
+    "group": "tailoring",
+    "category": "Chemises & Hauts / Silence Blanc / Vestes & Manteaux",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989190-1.webp",
+      "assets/989190-2.webp",
+      "assets/989190-3.webp",
+      "assets/989190-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/veste-blanc-casse-texturee-effet-frange/",
+    "variants": [
+      {
+        "id": 989236,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989237,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989238,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989293",
+    "title": "Gilet Blazer Esprit Collège Reworké",
+    "price": 949,
+    "currency": "MAD",
+    "group": "tailoring",
+    "category": "Chemises & Hauts / Silence Blanc / Vestes & Manteaux",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989293-1.webp",
+      "assets/989293-2.webp",
+      "assets/989293-3.webp",
+      "assets/989293-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/gilet-blazer-esprit-college-reworke/",
+    "variants": [
+      {
+        "id": 989294,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989295,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989296,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989249",
+    "title": "Veste Femme Grise Déstructurée",
+    "price": 750,
+    "currency": "MAD",
+    "group": "tailoring",
+    "category": "Chemises & Hauts / Silence Blanc / Vestes & Manteaux",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989249-1.webp",
+      "assets/989249-2.webp",
+      "assets/989249-3.webp",
+      "assets/989249-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/veste-femme-grise-destructuree/",
+    "variants": [
+      {
+        "id": 989250,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989251,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989252,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989277",
+    "title": "Ensemble Gilet & Trench Rayé Chic Déstructuré",
+    "price": 1499,
+    "currency": "MAD",
+    "group": "ensembles",
+    "category": "Chemises & Hauts / Ensembles / Silence Blanc / Vestes & Manteaux",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989277-1.webp",
+      "assets/989277-2.webp",
+      "assets/989277-3.webp",
+      "assets/989277-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/ensemble-gilet-trench-raye-chic-destructure/",
+    "variants": [
+      {
+        "id": 989279,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989280,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989281,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989396",
+    "title": "Ensemble Denim Indigo – Élégance Urbaine",
+    "price": 960,
+    "currency": "MAD",
+    "group": "ensembles",
+    "category": "",
+    "sizes": [
+      "L",
+      "M"
+    ],
+    "available": true,
+    "images": [
+      "assets/989396-1.png"
+    ],
+    "source": "https://kryatelier.com/produit/ensemble-denim-indigo-elegance-urbaine/",
+    "variants": [
+      {
+        "id": 989397,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "m"
+          }
+        ]
+      },
+      {
+        "id": 989398,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "xl"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989268",
+    "title": "Robe Pull Femme Longue Noire",
+    "price": 950,
+    "currency": "MAD",
+    "group": "essentials",
+    "category": "Robes / Silence Blanc",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989268-1.webp",
+      "assets/989268-2.webp",
+      "assets/989268-3.webp",
+      "assets/989268-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/robe-pull-femme-longue-noire/",
+    "variants": [
+      {
+        "id": 989269,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989270,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989271,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989239",
+    "title": "Pantalon Large Femme Noir Texturé Effet Frangé",
+    "price": 600,
+    "currency": "MAD",
+    "group": "essentials",
+    "category": "Denim / Pantalons / Silence Blanc",
+    "sizes": [
+      "36",
+      "38",
+      "40"
+    ],
+    "available": true,
+    "images": [
+      "assets/989239-1.webp",
+      "assets/989239-2.webp",
+      "assets/989239-3.webp",
+      "assets/989239-4.webp"
+    ],
+    "source": "https://kryatelier.com/produit/pantalon-large-femme-noir/",
+    "variants": [
+      {
+        "id": 989246,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "36"
+          }
+        ]
+      },
+      {
+        "id": 989247,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "38"
+          }
+        ]
+      },
+      {
+        "id": 989248,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "40"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "989301",
+    "title": "Veste Sweat Contraste Texturé",
+    "price": 850,
+    "currency": "MAD",
+    "group": "tailoring",
+    "category": "Silence Blanc / Vestes & Manteaux",
+    "sizes": [
+      "L",
+      "M",
+      "S"
+    ],
+    "available": true,
+    "images": [
+      "assets/989301-1.webp",
+      "assets/989301-2.webp"
+    ],
+    "source": "https://kryatelier.com/produit/veste-sweat-contraste-texture/",
+    "variants": [
+      {
+        "id": 989302,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "xl"
+          }
+        ]
+      },
+      {
+        "id": 989303,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "m"
+          }
+        ]
+      },
+      {
+        "id": 989304,
+        "attributes": [
+          {
+            "name": "Taille",
+            "value": "s"
+          }
+        ]
+      }
+    ]
+  }
+]
